@@ -38,4 +38,4 @@ header{
 
 .hero{@include flexa-dentro;@include slide;margin-top: 0; margin-bottom: 50px;;padding: 20px 100px;}
 #carrello{@include flexa-dentro;}
-#carrello img{width:20%; margin: 20px; @include floating(1);}
+#carrello img{width:20%; margin: 20px; @include floating();}

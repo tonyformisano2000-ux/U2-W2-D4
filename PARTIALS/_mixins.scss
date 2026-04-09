@@ -1,8 +1,7 @@
-@mixin floating ($x){
+@mixin floating ($x:null){
 @if $x==null{ 
     border-radius: 8px;
     box-shadow:5px 5px 10px 2px black;
-    border: 1px solid #bd83ff;
 }
 @else if $x==1 {border-radius: 8px;
     box-shadow:8px 8px 20px 8px black;
