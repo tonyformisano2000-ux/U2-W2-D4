@@ -1,0 +1,41 @@
+
+li,p,button{
+    font-size:$small-text;
+}
+h1{font-size: $title-big;}
+
+header{
+    background-color: $viola;
+    nav{
+        @include flexa-fuori;
+        padding:10px;
+        p{color:black;}
+        li{color:white;
+        display:inline-block;
+    margin: 0 10px;}
+
+    }
+    #hero{
+        h1{color:$titolo; display:inline-block;}
+        p{color:white;display:inline-block;}
+        button{color:white;}
+        button:first-of-type{
+            background-color: $blu;
+        }
+        button:nth-of-type(2){
+            background-color: $arancione;
+        }
+        }
+        button:nth-of-type(3){
+            background-color: $verde;
+        }
+        img{border:1px solid #bd83ff}
+    }
+
+    #imgContainer{height: 380px;
+    width:380px}
+    #imgContainer img{height:100%; @include floating(1)}
+
+.hero{@include flexa-dentro;margin-top: 0;padding: 20px 100px;}
+#carrello{@include flexa-dentro;}
+#carrello img{width:20%; margin: 20px; @include floating(1); position:relative; top:110px;}

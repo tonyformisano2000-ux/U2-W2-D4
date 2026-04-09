@@ -1,0 +1,192 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+body {
+  line-height: 1;
+}
+
+ol, ul {
+  list-style: none;
+}
+
+blockquote, q {
+  quotes: none;
+}
+
+blockquote:before, blockquote:after,
+q:before, q:after {
+  content: "";
+  content: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+.p-sm {
+  padding: 5px;
+}
+
+.p-smp {
+  padding: 10px;
+}
+
+.p-md {
+  padding: 20px;
+}
+
+.p-mdp {
+  padding: 25px;
+}
+
+.p-lg {
+  padding: 40px;
+}
+
+.p-xl {
+  padding: 50px;
+}
+
+.p-xxl {
+  padding: 100px;
+}
+
+.m-sm {
+  margin: 5px;
+}
+
+.m-smp {
+  margin: 10px;
+}
+
+.m-md {
+  margin: 20px;
+}
+
+.m-mdp {
+  margin: 25px;
+}
+
+.m-lg {
+  margin: 40px;
+}
+
+.m-xl {
+  margin: 50px;
+}
+
+.m-xxl {
+  margin: 100px;
+}
+
+li, p, button {
+  font-size: 12pt;
+}
+
+h1 {
+  font-size: 40pt;
+}
+
+header {
+  background-color: #640fc5;
+}
+header nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+header nav p {
+  color: black;
+}
+header nav li {
+  color: white;
+  display: inline-block;
+  margin: 0 10px;
+}
+header #hero h1 {
+  color: #28064f;
+  display: inline-block;
+}
+header #hero p {
+  color: white;
+  display: inline-block;
+}
+header #hero button {
+  color: white;
+}
+header #hero button:first-of-type {
+  background-color: #0e6cff;
+}
+header #hero button:nth-of-type(2) {
+  background-color: #ff8700;
+}
+header button:nth-of-type(3) {
+  background-color: #4caf50;
+}
+header img {
+  border: 1px solid #bd83ff;
+}
+
+#imgContainer {
+  height: 380px;
+  width: 380px;
+}
+
+#imgContainer img {
+  height: 100%;
+  border-radius: 8px;
+  box-shadow: 8px 8px 20px 8px black;
+  border: 1px solid #bd83ff;
+}
+
+.hero {
+  display: flex;
+  justify-content: center;
+  margin-top: 0;
+  padding: 20px 100px;
+}
+
+#carrello {
+  display: flex;
+  justify-content: center;
+}
+
+#carrello img {
+  width: 20%;
+  margin: 20px;
+  border-radius: 8px;
+  box-shadow: 8px 8px 20px 8px black;
+  border: 1px solid #bd83ff;
+  position: relative;
+  top: 110px;
+}/*# sourceMappingURL=stylesheet.css.map */

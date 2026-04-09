@@ -1,0 +1,27 @@
+@mixin flexa-dentro{display: flex;
+    justify-content:center;
+}
+ @mixin flexa-fuori{
+    display: flex;
+    justify-content:space-between;
+ }
+
+ $padding-map:(sm:5px,smp: 10px, md:20px, mdp:25px, lg:40px, xl:50px, xxl:100px);
+ @each $nome, $valore in $padding-map{
+.p-#{$nome}{
+    padding: $valore;
+}
+ }
+ $margin-map:(sm:5px,smp: 10px, md:20px, mdp:25px, lg:40px, xl:50px, xxl:100px);
+ @each $nome, $valore in $padding-map{
+.m-#{$nome}{
+    margin: $valore;
+}
+ }
+
+// @media  screen and (<=768) {
+    
+// }
+// @media  screen and (<=992) {
+    
+// }

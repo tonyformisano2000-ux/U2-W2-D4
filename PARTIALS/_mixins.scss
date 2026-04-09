@@ -1,0 +1,16 @@
+@mixin floating ($x){
+@if $x==null{ 
+    border-radius: 8px;
+    box-shadow:5px 5px 10px 2px black;
+    border: 1px solid #bd83ff;
+}
+@else if $x==1 {border-radius: 8px;
+    box-shadow:8px 8px 20px 8px black;
+    border: 1px solid #bd83ff;}
+@else if $x==2 {border-radius: 10px;
+    box-shadow:10px 10px 30px 15px black;
+    border: 2px solid #bd83ff;}
+@else if $x==3 {border-radius: 15px;
+    box-shadow:18px 18px 50px 20px black;
+    border: 3px solid #bd83ff;}
+}
