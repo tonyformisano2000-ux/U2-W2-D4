@@ -14,3 +14,6 @@
     box-shadow:18px 18px 50px 20px black;
     border: 3px solid #bd83ff;}
 }
+@mixin slide{
+    position:relative; top:70px;
+}

@@ -9,15 +9,15 @@ header{
     nav{
         @include flexa-fuori;
         padding:10px;
-        p{color:black;}
+        p{color:black; font-weight: 700;}
         li{color:white;
         display:inline-block;
     margin: 0 10px;}
 
     }
     #hero{
-        h1{color:$titolo; display:inline-block;}
-        p{color:white;display:inline-block;}
+        h1{color:$titolo; display:inline-block;font-weight: 700;}
+        p{color:white;display:inline-block; margin:20px 0;}
         button{color:white;}
         button:first-of-type{
             background-color: $blu;
@@ -34,8 +34,8 @@ header{
 
     #imgContainer{height: 380px;
     width:380px}
-    #imgContainer img{height:100%; @include floating(1)}
+    #imgContainer img{height:100%; @include floating(1);}
 
-.hero{@include flexa-dentro;margin-top: 0;padding: 20px 100px;}
+.hero{@include flexa-dentro;@include slide;margin-top: 0; margin-bottom: 50px;;padding: 20px 100px;}
 #carrello{@include flexa-dentro;}
-#carrello img{width:20%; margin: 20px; @include floating(1); position:relative; top:110px;}
+#carrello img{width:20%; margin: 20px; @include floating(1);}

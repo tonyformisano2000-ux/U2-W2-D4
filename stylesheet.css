@@ -127,6 +127,7 @@ header nav {
 }
 header nav p {
   color: black;
+  font-weight: 700;
 }
 header nav li {
   color: white;
@@ -136,10 +137,12 @@ header nav li {
 header #hero h1 {
   color: #28064f;
   display: inline-block;
+  font-weight: 700;
 }
 header #hero p {
   color: white;
   display: inline-block;
+  margin: 20px 0;
 }
 header #hero button {
   color: white;
@@ -172,7 +175,10 @@ header img {
 .hero {
   display: flex;
   justify-content: center;
+  position: relative;
+  top: 70px;
   margin-top: 0;
+  margin-bottom: 50px;
   padding: 20px 100px;
 }
 
@@ -187,6 +193,4 @@ header img {
   border-radius: 8px;
   box-shadow: 8px 8px 20px 8px black;
   border: 1px solid #bd83ff;
-  position: relative;
-  top: 110px;
 }/*# sourceMappingURL=stylesheet.css.map */
